@@ -93,3 +93,7 @@
 ![end](https://upload-images.jianshu.io/upload_images/4171480-5e5bc503e2711cc4.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 好了，看看你的显示器。
+
+如果好用请去github页面点星点赞，交流加qq群：
+
+![图片发自简书App](http://upload-images.jianshu.io/upload_images/4171480-e0204ead0fb41d5e.jpg)
