@@ -1,9 +1,11 @@
 # 一、工具准备
 
 链接：https://github.com/ivanhao/pvetools
+
 # 二、安装
 
 按github链接的说明进行安装，如果安装有问题，请再看一遍说明，并查看wiki中的FAQ。
+
 # 三、使用
 
 1. 按说明安装好并运行后，主界面：
@@ -30,6 +32,12 @@
 
 ![done](https://upload-images.jianshu.io/upload_images/4171480-d06462a3cf5f2401.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
+***
+## 到这里开启硬件直通的配置就完成了，以下是显卡直通的说明。
+> 需要配置什么硬件直通给虚拟机，可以通过pve的web界面进行配置，添加pci就可以了![pci](https://upload-images.jianshu.io/upload_images/4171480-f4a48bb54979afe8.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+例如你的硬盘直通（sata控制器）啊，什么的
+***
+
 5. 重启后，还按上面步骤回到这界面，这回给现有的虚拟机进行配置直通（注意，是现有的虚拟机，工具不会帮你自动创建，它是个傻子）
 
 ![reconfig](https://upload-images.jianshu.io/upload_images/4171480-0228e7c9070a5ee8.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
@@ -43,7 +51,6 @@
 7. 这里工具会帮你过滤出来显卡设备，不需要从一堆里面自己找了
 
 ![config](https://upload-images.jianshu.io/upload_images/4171480-2f0267f47f39131c.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
-
 标好星号后点OK下一步
 
 8. 按提示确认后，提示安装成功
@@ -89,7 +96,6 @@
 还有提示？是的，你需要把你直通的虚拟机里的键盘鼠标带过去不啊？还是你不怕麻烦要自己搞啊？有自动的功能为什么不用？？？
 
 ![almost end](https://upload-images.jianshu.io/upload_images/4171480-e1590c98f0ad79a2.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
-
 ![end](https://upload-images.jianshu.io/upload_images/4171480-5e5bc503e2711cc4.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 好了，看看你的显示器。
