@@ -1,3 +1,15 @@
+# 一、工具准备
+
+链接：https://github.com/ivanhao/pvetools
+
+# 二、安装
+
+按github链接的说明进行安装，如果安装有问题，请再看一遍说明，并查看wiki中的FAQ。
+
+# 三、使用
+
+1. 按说明安装好并运行后，主界面：
+
 ![main](https://upload-images.jianshu.io/upload_images/4171480-e6f615cef5c243ec.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 由此进入
