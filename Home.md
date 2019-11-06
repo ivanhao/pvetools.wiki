@@ -3,3 +3,4 @@
 ### [b 配置apt源(更换为ustc.edu.cn,去除企业源等)](https://github.com/ivanhao/pvetools/wiki/b-%E9%85%8D%E7%BD%AEapt%E6%BA%90(%E6%9B%B4%E6%8D%A2%E4%B8%BAustc.edu.cn,%E5%8E%BB%E9%99%A4%E4%BC%81%E4%B8%9A%E6%BA%90%E7%AD%89))
 ### [i 硬件直通及显卡直通配置](https://github.com/ivanhao/pvetools/wiki/i-%E7%A1%AC%E4%BB%B6%E7%9B%B4%E9%80%9A%E5%8F%8A%E6%98%BE%E5%8D%A1%E7%9B%B4%E9%80%9A%E9%85%8D%E7%BD%AE)
 ### [j 配置pve的web界面显示传感器温度](https://github.com/ivanhao/pvetools/wiki/j--%E9%85%8D%E7%BD%AEpve%E7%9A%84web%E7%95%8C%E9%9D%A2%E6%98%BE%E7%A4%BA%E4%BC%A0%E6%84%9F%E5%99%A8%E6%B8%A9%E5%BA%A6)
+### [m 1 配置docker web界面](https://github.com/ivanhao/pvetools/wiki/m--1-%E9%85%8D%E7%BD%AEdocker-web%E7%95%8C%E9%9D%A2)
