@@ -26,6 +26,8 @@
 
 > 注意，这里9000和8000端口不能被占用，否则无法开启
 
+>同时，需要注意的是，docker这个，重启主系统后，需要再用工具进入配置web界面那里才可以，默认不是自启动
+
 如果好用请去github页面点星点赞，交流加qq群：
 
 ![图片发自简书App](http://upload-images.jianshu.io/upload_images/4171480-e0204ead0fb41d5e.jpg)
